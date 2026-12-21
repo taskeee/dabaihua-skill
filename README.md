@@ -1,5 +1,7 @@
 # 大白话 SKILL —— 防止 AI 汇报"修好了"但实际没修好 / dabaihua SKILL
 
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
+
 > **一句话**：一个给"不写代码、只看界面"的用户用的 AI 行为约束技能（SKILL），把"改完之后有据可查、真的复测过"钉成硬约束。
 > One-liner: a behavioral constraint skill for AI agents, designed for users who can't read code — pinning "verifiable, actually retested after the change" as a hard rule.
 
@@ -137,4 +139,4 @@ All three answered = a real delivery.
 
 ## License
 
-MIT
+本版本的原创技能和说明采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。本次变更不撤销[早期版本](https://github.com/taskeee/dabaihua-skill/tree/7b1a9f34828ce175ff2b65bacf72325c09c1463c)已授予的 MIT 权利。
