@@ -1,5 +1,7 @@
 # dabaihua SKILL — Stop the AI from reporting "fixed" when nothing is fixed
 
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
+
 > **One-liner**: a behavioral constraint skill for AI agents, designed for users who can't read code — pinning "verifiable, actually retested after the change" as a hard rule.
 
 [English](README.en.md) | [简体中文](README.md)
@@ -70,4 +72,4 @@ All three answered = a real delivery.
 
 ## License
 
-MIT
+The original skill and documentation in this version use [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). This does not revoke MIT rights already granted for [earlier versions](https://github.com/taskeee/dabaihua-skill/tree/7b1a9f34828ce175ff2b65bacf72325c09c1463c).
